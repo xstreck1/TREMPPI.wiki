@@ -1,9 +1,13 @@
 TREMPPI is currently developed tool for modelling and analysis of qualitative regulatory and signalling networks.
 
-### OBTAIN
+## DOWNLOAD
+The only binary distribution as of now is for Ubuntu.
+### UBUNTU
+[Ubuntu 32-bit binary](http://dibimath.github.io/tremppi). Requires Ubuntu packages Boost 1.55+, Gecode 3.6+, Python 3.2+
+### COMPILE
+See README of the project.
 
-
-### USAGE
+## USAGE
 
     tremppi command [options]
             browse: open the IDE
