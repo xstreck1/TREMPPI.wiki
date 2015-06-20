@@ -1,5 +1,7 @@
 TREMPPI is currently developed tool for modelling and analysis of qualitative regulatory and signalling networks.
 
+**THIS IS A PRE-ALPHA VERSION, INTERESTED USERS SHOULD CONTACT DEVELOPERS AT esther@fi.muni.cz**
+
 ## DOWNLOAD
 The only binary distribution as of now is for Ubuntu.
 ### UBUNTU
